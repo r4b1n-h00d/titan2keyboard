@@ -7,8 +7,8 @@ Aplikacja **Titan 2 Keyboard** (dalej: „Aplikacja”) jest klawiaturą ekranow
 ## 1. Administrator danych
 
 Administratorem Aplikacji jest:
-**[TWOJA NAZWA / IMIĘ I NAZWISKO]**  
-Kontakt: **[TWÓJ ADRES E-MAIL]**
+**Krzysztof Tucholski**  
+Kontakt: **tucholski@gmail.com**
 
 ## 2. Zakres przetwarzania danych
 
