@@ -85,21 +85,21 @@
     {
       "keymapId": "french",
       "id": "fr",
-      "version": 2,
+      "version": 3,
       "fileName": "fr_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "af97640466f239eea769032a8f97caf2a5a1b5d05a5071ccff4f9678d8bea76c",
-      "size": 6046672,
+      "releaseTag": "dict-20261217-190252-e9e54043",
+      "sha256": "d8beff0e574aea8f2dc40cb05b73a1d2b83169417f4e4a01a634bebf6c2ce1fd",
+      "size": 6223974,
       "compressed": "gzip"
     },
     {
       "keymapId": "french_qwerty",
       "id": "fr_qwerty",
-      "version": 2,
+      "version": 3,
       "fileName": "fr_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "af97640466f239eea769032a8f97caf2a5a1b5d05a5071ccff4f9678d8bea76c",
-      "size": 6046672,
+      "releaseTag": "dict-20261217-190252-e9e54043",
+      "sha256": "d8beff0e574aea8f2dc40cb05b73a1d2b83169417f4e4a01a634bebf6c2ce1fd",
+      "size": 6223974,
       "compressed": "gzip"
     },
     {
