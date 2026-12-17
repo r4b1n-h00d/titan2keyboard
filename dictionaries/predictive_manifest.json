@@ -235,21 +235,21 @@
     {
       "keymapId": "vietnamese",
       "id": "vi",
-      "version": 2,
+      "version": 3,
       "fileName": "vi_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "647d1d57d1025423c6cddf81eff258d3fc0092b45bf394e13a8f0c56e02dcccd",
-      "size": 2714272,
+      "releaseTag": "dict-20261217-183627-d67f9d60",
+      "sha256": "44901914754f63f7b1626a40f98aabbf37ac742f6477000362d8a1de592010fa",
+      "size": 4929331,
       "compressed": "gzip"
     },
     {
       "keymapId": "vietnamese_telex",
       "id": "vi_telex",
-      "version": 2,
+      "version": 3,
       "fileName": "vi_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "647d1d57d1025423c6cddf81eff258d3fc0092b45bf394e13a8f0c56e02dcccd",
-      "size": 2714272,
+      "releaseTag": "dict-20261217-183627-d67f9d60",
+      "sha256": "44901914754f63f7b1626a40f98aabbf37ac742f6477000362d8a1de592010fa",
+      "size": 4929331,
       "compressed": "gzip"
     }
   ]
