@@ -5,11 +5,11 @@
     {
       "keymapId": "arabic",
       "id": "ar",
-      "version": 2,
+      "version": 3,
       "fileName": "ar_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "a09e847532c08dbefbf415e49750d417ee2b5ce736b6bcdb1b39213b32df25cc",
-      "size": 4436627,
+      "releaseTag": "dict-20261217-132919-1f0b293d",
+      "sha256": "86bb9bbac7c265380e274bbf9c2b0c890543df19221577cd5fa96f0c7a4e1da3",
+      "size": 5331395,
       "compressed": "gzip"
     },
     {
@@ -105,21 +105,21 @@
     {
       "keymapId": "hebrew",
       "id": "he",
-      "version": 2,
+      "version": 3,
       "fileName": "he_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "c9e52cd2c464afce65a7bb186856c3cb27a1115122acaa027bbf6e9e5443718d",
-      "size": 1532083,
+      "releaseTag": "dict-20261217-132919-1f0b293d",
+      "sha256": "ce911de94e4c6f1321facd8cef336bccb39821ba93b600021d100f1a3e01673b",
+      "size": 5467526,
       "compressed": "gzip"
     },
     {
       "keymapId": "hebrew_2018",
       "id": "he_2018",
-      "version": 2,
+      "version": 3,
       "fileName": "he_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "c9e52cd2c464afce65a7bb186856c3cb27a1115122acaa027bbf6e9e5443718d",
-      "size": 1532083,
+      "releaseTag": "dict-20261217-132919-1f0b293d",
+      "sha256": "ce911de94e4c6f1321facd8cef336bccb39821ba93b600021d100f1a3e01673b",
+      "size": 5467526,
       "compressed": "gzip"
     },
     {
