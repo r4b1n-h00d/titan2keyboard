@@ -175,11 +175,11 @@
     {
       "keymapId": "russian",
       "id": "ru",
-      "version": 2,
+      "version": 3,
       "fileName": "ru_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "a8fe06ac767468154bfb07b02130d21789a63abe860a379dd8dc95a2b9ad14cf",
-      "size": 1083760,
+      "releaseTag": "dict-20261217-182802-b22d2d87",
+      "sha256": "fcfa085d42914980c189b7e936b9dfde5877d0fa462a67a8b3aa447f1e95a1ce",
+      "size": 5978552,
       "compressed": "gzip"
     },
     {
