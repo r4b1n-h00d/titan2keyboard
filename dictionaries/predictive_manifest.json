@@ -45,11 +45,11 @@
     {
       "keymapId": "greek",
       "id": "el",
-      "version": 2,
+      "version": 3,
       "fileName": "el_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "5f9fa5a60ff5dc79e2bb9eeb63b99372bb079abe289122780b7ef7531a679dd1",
-      "size": 3634554,
+      "releaseTag": "dict-20261217-142056-0aa18ff0",
+      "sha256": "ec0300bc86d16bbf813303b970e9cad600ed44e732bebb6a9fe533081060212b",
+      "size": 6627240,
       "compressed": "gzip"
     },
     {
