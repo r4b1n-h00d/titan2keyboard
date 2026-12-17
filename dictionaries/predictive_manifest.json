@@ -225,11 +225,11 @@
     {
       "keymapId": "ukrainian",
       "id": "uk",
-      "version": 2,
+      "version": 3,
       "fileName": "uk_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "e90e9f330cdd05c9a1e843e98131917e9e4dbff7ef437bd14c2f3a7e88897836",
-      "size": 552394,
+      "releaseTag": "dict-20261217-183021-38fb6af2",
+      "sha256": "d443114d9ce0308be6c960130db8d58c1f22eed6822586ad98038c2727739750",
+      "size": 5847232,
       "compressed": "gzip"
     },
     {
