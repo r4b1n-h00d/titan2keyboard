@@ -165,11 +165,11 @@
     {
       "keymapId": "polish",
       "id": "pl",
-      "version": 2,
+      "version": 3,
       "fileName": "pl_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "067c40f17e25d41fcc7cc6314abc24d211ce1c66960019cf2b72cdb0928a1b26",
-      "size": 5918567,
+      "releaseTag": "dict-20261218-063227-dd71abc5",
+      "sha256": "027954bef84a83450f3d709a38d1f3550a19232cef528662c6724a5f3a238b09",
+      "size": 6078619,
       "compressed": "gzip"
     },
     {
