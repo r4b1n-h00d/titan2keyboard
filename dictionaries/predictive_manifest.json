@@ -145,11 +145,11 @@
     {
       "keymapId": "dutch",
       "id": "nl",
-      "version": 2,
+      "version": 3,
       "fileName": "nl_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "a5bce51c7905ff95a4ca5c304267fc6d4c5f89732129ad7e709a8b9188785c8f",
-      "size": 6805405,
+      "releaseTag": "dict-20261218-061733-dac89715",
+      "sha256": "22ccaf11d7a699ddabb1c724d741980ed9b781f96baf5d783fffc034897bbe4b",
+      "size": 6654409,
       "compressed": "gzip"
     },
     {
