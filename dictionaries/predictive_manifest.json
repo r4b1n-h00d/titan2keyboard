@@ -411,6 +411,86 @@
       "compressed": "gzip",
       "size": 4090152,
       "sha256": "f3d6fa0b03ed35cbabce7a263e234deb2d9f2e901172a0d5697d30835df6a0cf"
+    },
+    {
+      "id": "si",
+      "keymapId": "sinhala",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "si_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 3774506,
+      "sha256": "c29539a103f19e1ddafb9983694870116ac9564a39d56b0b74a6e5c9750e29e7"
+    },
+    {
+      "id": "ml",
+      "keymapId": "malayalam",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "ml_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 4243992,
+      "sha256": "faf0dd1ea07696e1205c0a16bdd1a7bc308e75966a2a23976e0db87e379737ea"
+    },
+    {
+      "id": "ta",
+      "keymapId": "tamil",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "ta_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 2145004,
+      "sha256": "5bd0c5e6cf2b181ebf45354bc5103a8705e4515a41d8dc78db194b42b4cbaf7e"
+    },
+    {
+      "id": "te",
+      "keymapId": "telugu",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "te_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 1576997,
+      "sha256": "b99df888848978c13ecb551d317fdde9fe24f206c5634d0dd0fb23c8bc83abc2"
+    },
+    {
+      "id": "ca",
+      "keymapId": "catalan",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "ca_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 1838954,
+      "sha256": "97720c64df945f15cf28bb539bab64bb6f726bf63973108b0d14d412be050f2a"
+    },
+    {
+      "id": "eu",
+      "keymapId": "basque",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "eu_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 1682045,
+      "sha256": "7b26ad35a485addfc1e58ea1e55944a7d5eb1552052e1901e9e810a11bff661a"
+    },
+    {
+      "id": "be",
+      "keymapId": "belarusian",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "be_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 515955,
+      "sha256": "34632c95e76355e889b3a1fbcb9db86b7eaeb2a9bce0d1ea9aa13266e60937f5"
+    },
+    {
+      "id": "ne",
+      "keymapId": "nepali",
+      "version": 3,
+      "releaseTag": "dict-20261218-151342-8fcdada5",
+      "fileName": "ne_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 449100,
+      "sha256": "f24989c81e0ce138ad6a79a1f02754d8e5cd827c451e2cece6dee3691c2b60b1"
     }
   ]
 }
