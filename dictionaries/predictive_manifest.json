@@ -195,11 +195,11 @@
     {
       "keymapId": "swedish",
       "id": "sv",
-      "version": 2,
+      "version": 3,
       "fileName": "sv_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "52057394ab33acb4895e92ed4da776121814ed68eda909ae7e9bbb73657ee21f",
-      "size": 6573400,
+      "releaseTag": "dict-20261218-045312-e9b938cb",
+      "sha256": "e7fc634c267a33eb2f6db2626ca84f82dddf23f86e5cf62949db434d2ad75e85",
+      "size": 6546801,
       "compressed": "gzip"
     },
     {
