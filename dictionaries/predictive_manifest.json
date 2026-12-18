@@ -135,11 +135,11 @@
     {
       "keymapId": "italian",
       "id": "it",
-      "version": 2,
+      "version": 3,
       "fileName": "it_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "295534d52cfdc283419c82929b5f8b78995cfb6b2ddd3dbfbc3a02e2d49a88e5",
-      "size": 6025354,
+      "releaseTag": "dict-20261218-043515-f0385a0a",
+      "sha256": "ba2e634faa7f100135355888650f34ecfe05b4d0341423acfcdd08d8389eaa8e",
+      "size": 6074095,
       "compressed": "gzip"
     },
     {
