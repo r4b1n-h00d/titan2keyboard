@@ -65,11 +65,11 @@
     {
       "keymapId": "spanish",
       "id": "es",
-      "version": 2,
+      "version": 3,
       "fileName": "es_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "db359b1da87d1b063035f5036b041ea09d885403cff126673fb229b8a570b8bb",
-      "size": 5411839,
+      "releaseTag": "dict-20261218-185147-2e1aeb71",
+      "sha256": "9d9b4021c2231f3c4864d5b10e683c030ddc463b63d86d2dfd58bdae86b4b439",
+      "size": 5917148,
       "compressed": "gzip"
     },
     {
@@ -215,11 +215,11 @@
     {
       "keymapId": "turkish",
       "id": "tr",
-      "version": 2,
+      "version": 3,
       "fileName": "tr_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "2967a0b25544efbc37b8ff3d1376da18d288c6f74d3ca1faeec186fd094a8b63",
-      "size": 7842438,
+      "releaseTag": "dict-20261218-185147-2e1aeb71",
+      "sha256": "5f9949e1f945af144c446bb45ca282affed71d468be9edf51fbec94f004d23d3",
+      "size": 6250104,
       "compressed": "gzip"
     },
     {
