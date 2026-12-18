@@ -25,11 +25,11 @@
     {
       "keymapId": "danish",
       "id": "da",
-      "version": 2,
+      "version": 3,
       "fileName": "da_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "f42bf97e7efadedc4082fb4df7c12a50ccbb2fe8098931c686f20bee9c4c8aca",
-      "size": 6123005,
+      "releaseTag": "dict-20261218-053141-66e5554f",
+      "sha256": "3ff69e45ab6f5b0ee4d440503c02533913bc806770468ebdeff4d152367a67d5",
+      "size": 6371455,
       "compressed": "gzip"
     },
     {
