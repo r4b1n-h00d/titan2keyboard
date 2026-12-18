@@ -331,6 +331,86 @@
       "compressed": "gzip",
       "size": 5651867,
       "sha256": "b93cc98de05ff0ec149855469bab812c91c710f622fe7aac55f00b57f15a7103"
+    },
+    {
+      "id": "hr",
+      "keymapId": "croatian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "hr_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 5537271,
+      "sha256": "836d67815d822cee2be3c4274da8a174704c407a011284359b0613660acbdd8e"
+    },
+    {
+      "id": "sl",
+      "keymapId": "slovenian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "sl_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 5478522,
+      "sha256": "1300bc93e4d12e2da54d91e4ee5b848a3c3adba5be7b14e66573a1874a5659e8"
+    },
+    {
+      "id": "sl_slovene",
+      "keymapId": "slovene",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "sl_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 5478522,
+      "sha256": "1300bc93e4d12e2da54d91e4ee5b848a3c3adba5be7b14e66573a1874a5659e8"
+    },
+    {
+      "id": "lt",
+      "keymapId": "lithuanian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "lt_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 4319184,
+      "sha256": "c445642ec6023d7347864d1df48c54292c4fae710e4a2bea77c9c83c14b90b3d"
+    },
+    {
+      "id": "lv",
+      "keymapId": "latvian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "lv_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 2632904,
+      "sha256": "ec07a7296bbb2c5b1d0b0ae0b669a94e9f7ae742dfd245b2d72b7e3e56dcfaa0"
+    },
+    {
+      "id": "mk",
+      "keymapId": "macedonian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "mk_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 4216573,
+      "sha256": "561af773bdc232b2a67376d3364211a8c5e8db8b0cc37453ede3a623bce4daad"
+    },
+    {
+      "id": "sq",
+      "keymapId": "albanian",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "sq_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 2838949,
+      "sha256": "007705b4151021125baee1a6d8087ff51b12ec4da8d087ef32c3e629e2bca912"
+    },
+    {
+      "id": "is",
+      "keymapId": "icelandic",
+      "version": 3,
+      "releaseTag": "dict-20261218-150913-cd7d6749",
+      "fileName": "is_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 4090152,
+      "sha256": "f3d6fa0b03ed35cbabce7a263e234deb2d9f2e901172a0d5697d30835df6a0cf"
     }
   ]
 }
