@@ -125,11 +125,11 @@
     {
       "keymapId": "hungarian",
       "id": "hu",
-      "version": 2,
+      "version": 3,
       "fileName": "hu_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "f70274ee8a84b9c78d6666b96f2d1e60ab05b61274b5bf2555e13fe7c0b81539",
-      "size": 5924570,
+      "releaseTag": "dict-20261218-050652-73456ed3",
+      "sha256": "d706a0b99e09459e54e13e8f72f22fed93ef63f4ccfe6986596ade068f60f489",
+      "size": 6670941,
       "compressed": "gzip"
     },
     {
