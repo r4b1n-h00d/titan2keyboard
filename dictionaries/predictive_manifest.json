@@ -15,11 +15,11 @@
     {
       "keymapId": "czech",
       "id": "cs",
-      "version": 2,
+      "version": 3,
       "fileName": "cs_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "39bfe37cb9af084b5839e6f15e667b7f41f739bce54903b9f922007fcd8b2b53",
-      "size": 5101943,
+      "releaseTag": "dict-20261218-044801-671d8903",
+      "sha256": "be0fa08e4cd297b1a1c6cf2944b7fe62ccacce61812cbda3bd7bcdc8b5fa0536",
+      "size": 6012397,
       "compressed": "gzip"
     },
     {
