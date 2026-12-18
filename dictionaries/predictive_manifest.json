@@ -55,11 +55,11 @@
     {
       "keymapId": "english",
       "id": "en",
-      "version": 2,
+      "version": 3,
       "fileName": "en_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "db3b8e138bcd528fe5248102de2c5b1fece36176c599b9d2caa9872da9a37d67",
-      "size": 6081667,
+      "releaseTag": "dict-20261218-041841-ddda4adc",
+      "sha256": "18783c4770a568a99b88a2b6e4a414eb0c8ef9e49f03604adc45db6e18a4b500",
+      "size": 6196072,
       "compressed": "gzip"
     },
     {
