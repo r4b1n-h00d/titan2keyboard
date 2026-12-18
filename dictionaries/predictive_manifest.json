@@ -75,11 +75,11 @@
     {
       "keymapId": "estonian",
       "id": "et",
-      "version": 2,
+      "version": 3,
       "fileName": "et_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "a3ee39d4392db0f6a281c98522e37a54f23f5b0b2ccb52f04e3b88f2dcbac565",
-      "size": 5748525,
+      "releaseTag": "dict-20261218-060354-9f35a89f",
+      "sha256": "8a181d333bbf9c71f596e06044e5e4c8cea7956ebb54fef998d9c157a3537f39",
+      "size": 5943590,
       "compressed": "gzip"
     },
     {
