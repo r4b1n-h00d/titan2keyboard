@@ -35,11 +35,11 @@
     {
       "keymapId": "german",
       "id": "de",
-      "version": 2,
+      "version": 3,
       "fileName": "de_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "0f4982d3436041afd0c31ceb40a31193a5740ef982346059528cac8dde9d7906",
-      "size": 6319560,
+      "releaseTag": "dict-20261218-054740-2f631344",
+      "sha256": "858dbdb61438209a911d92bf9e925ee8ad9b137fac4025dbff9dd232b9b917e5",
+      "size": 6728081,
       "compressed": "gzip"
     },
     {
