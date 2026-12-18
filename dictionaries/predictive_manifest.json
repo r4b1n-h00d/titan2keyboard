@@ -491,6 +491,36 @@
       "compressed": "gzip",
       "size": 449100,
       "sha256": "f24989c81e0ce138ad6a79a1f02754d8e5cd827c451e2cece6dee3691c2b60b1"
+    },
+    {
+      "id": "sr_latn",
+      "keymapId": "serbian_latin",
+      "version": 3,
+      "releaseTag": "dict-20261218-170842-b8ca4a34",
+      "fileName": "sr_latn_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 5530428,
+      "sha256": "101951336b1cd297ab91103760816287177ee41e53adae91257f59191f37ff9b"
+    },
+    {
+      "id": "sr_latn_serbian",
+      "keymapId": "serbian",
+      "version": 3,
+      "releaseTag": "dict-20261218-170842-b8ca4a34",
+      "fileName": "sr_latn_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 5530428,
+      "sha256": "101951336b1cd297ab91103760816287177ee41e53adae91257f59191f37ff9b"
+    },
+    {
+      "id": "sr_cyrl",
+      "keymapId": "serbian_cyrillic",
+      "version": 3,
+      "releaseTag": "dict-20261218-170842-b8ca4a34",
+      "fileName": "sr_cyrl_opensubtitles2024.bin.gz",
+      "compressed": "gzip",
+      "size": 4630606,
+      "sha256": "40709db1ef76cf01a15c37455de7ff87d287bd3de8e96a7f3b5497ce5de11a8a"
     }
   ]
 }
