@@ -155,11 +155,11 @@
     {
       "keymapId": "no",
       "id": "no",
-      "version": 2,
+      "version": 3,
       "fileName": "no_opensubtitles2024.bin.gz",
-      "releaseTag": "dict-2025-13",
-      "sha256": "7a5b98b7f812ea90f292117418578879d260d14bd224eeb24b81e6b492db0945",
-      "size": 4797653,
+      "releaseTag": "dict-20261218-053525-110d38db",
+      "sha256": "193b2c4e5d70ea8d93fdf08277b14d34f0704fdbbbe49b4e031b065c5b9c61c9",
+      "size": 6313667,
       "compressed": "gzip"
     },
     {
